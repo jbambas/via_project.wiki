@@ -1,2 +1,5 @@
-VIA - Semester project assignment
-//todo
+# VIA Semester project assignment - Lunch menu viewer
+This web application was created in order to get the credit for subject Web application development (VIA) at FEE CTU. This is the application that receives restaurant's lunch menus via API of portal Zomato. There are also this menus complemented by funny gifs from portal giphy.com also via their API. List of restaurants from which it is possible to obtain a lunch menu will be stored in a local database. Application will be expose API (REST & JSON) to allow CRUD operations (adding a new restaurant to download list, getting all the restaurants from which can be downloaded data, etc.). 
+
+
+This web application is based on web framework Grails for programming language Groovy. Builded application is distributed in form *.war file and this file can be deployed on JSP application server (like Tomcat, Glassfish, etc.). Client for testing of exposed API is in form html page with JavaScript. Exposed API will be documented using Swagger.
