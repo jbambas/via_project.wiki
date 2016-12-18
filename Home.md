@@ -1,5 +1,26 @@
 # VIA Semester project assignment - Lunch menu viewer
-This web application was created in order to get the credit for subject Web application development (VIA) at FEE CTU. This is the application that receives restaurant's lunch menus via API of portal Zomato. There are also this menus complemented by funny gifs from portal giphy.com also via their API. List of restaurants from which it is possible to obtain a lunch menu will be stored in a local database. Application will be expose API (REST & JSON) to allow CRUD operations (adding a new restaurant to download list, getting all the restaurants from which can be downloaded data, etc.). 
+This web application was created in order to get the credit for subject Web application development (VIA) at FEE CTU. This is the application that receives restaurant's lunch menus via API of portal Zomato.
 
+## Využívané API
+* Google maps - https://developers.google.com/maps/documentation/javascript/adding-a-google-map
+* Google geocoding API - https://developers.google.com/maps/documentation/geocoding/start
+* Zomato API - https://developers.zomato.com/api
 
-This web application is based on web framework Grails for programming language Groovy. Builded application is distributed in form *.war file and this file can be deployed on JSP application server (like Tomcat, Glassfish, etc.). Client for testing of exposed API is in form html page with JavaScript. Exposed API will be documented using Swagger.
+## Úvodní obrazovka
+![alt tag](https://raw.githubusercontent.com/jbambas/via_project/master/doc/1.JPG)
+## Vyhledávání restaurací
+![alt tag](https://raw.githubusercontent.com/jbambas/via_project/master/doc/2.JPG)
+## Denní menu restaurace
+![alt tag](https://raw.githubusercontent.com/jbambas/via_project/master/doc/3.JPG)
+
+## Vystavované API
+Tato aplikace vystavuje API (REST, JSON) umožňující CRUD operace nad databází, obsahující uložené restaurace. Dále API poskytuje endpointy umožňující vyhledávání restaurací na Zomato API podle jména restaurace, zobrazení detailu restaurace s vypočtenou vzdáleností od zvolené adresy a získání údajů o denním menu restaurace pro dnešní den. 
+
+Dokumentace API (Swagger) - http://semester-project.cftest.homeatcloud.cz/static/index.html
+
+## Technologie
+K implementaci aplikace byl použit webový framework Grails pro jazyk Groovy. Aplikace je nasazaná ve službě Cloud Foundry, viz. odkaz na umístění aplikace. Aplikace je distribuována ve formě souboru \*.war, který je možné nasadit na JSP aplikační server (Tomcat, Glassfish apod.). Persistentní vrstva je tvořena MySQL databází.
+
+Aplikace - http://semester-project.cftest.homeatcloud.cz/
+
+Tento popis je také dostupný v anglickém jazyce na Wiki projektu.
